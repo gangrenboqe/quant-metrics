@@ -8,12 +8,11 @@ version = "0.1.0"
 description = "Eleven performance metrics for return series, standard library only"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Xie Yizhu" }]
 keywords = ["quant", "performance", "sharpe", "drawdown", "metrics"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
 ]
 
