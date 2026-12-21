@@ -42,4 +42,4 @@ python -m pytest
 
 ## 许可
 
-MIT
+许可证见 [LICENSE](LICENSE)。
